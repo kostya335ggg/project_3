@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бичун Иван Сергеевич - Персональный сайт</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Бичун Иван Сергеевич</h1>
+        <p>Студент ОмГТУ, специальность "Прикладная информатика"</p>
+        
+        <nav class="main-nav">
+            <a href="#about-me">Обо мне</a>
+            <a href="#hobbies-section">Увлечения</a>
+            <a href="#slider-section">Слайдер</a>
+            <a href="#education">Образование</a>
+            <a href="#contact-info">Контакты</a>
+        </nav>
+    </header>
+    
+    <main class="content">
+        <section id="about-me" class="section-block">
+            <h2>Об авторе</h2>
+            <div class="about-content">
+                <img src="foto.jpg" alt="Фото" class="profile-pic"/>
+                <div class="info-block">
+                    <p>Всем привет! Меня зовут Бичун Иван Сергеевич. Я обучаюсь в Омском государственном техническом университете на специальности "Прикладная информатика".</p>
+                    <p>С детства интересуюсь технологиями и компьютерами, что и определило мой выбор профессии. Считаю, что информационные технологии - это будущее, и хочу стать частью этого будущего.</p>
+                    <p>В свободное время занимаюсь самообразованием, изучаю новые технологии и языки программирования.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="hobbies-section" class="section-block">
+            <h2>Добавить новое увлечение</h2>
+            
+            <form id="hobby-form" class="hobby-form">
+                <div class="form-group">
+                    <label for="hobby-name">Увлечение *</label>
+                    <input type="text" id="hobby-name" placeholder="Например: Футбол">
+                    <div class="error-message" id="error-hobby-name"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="hobby-description">Описание *</label>
+                    <input type="text" id="hobby-description" placeholder="Например: Игра в футбол по выходным">
+                    <div class="error-message" id="error-hobby-description"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="hobby-level">Уровень опыта *</label>
+                    <select id="hobby-level">
+                        <option value="">Выберите уровень</option>
+                        <option value="Начальный">Начальный</option>
+                        <option value="Средний">Средний</option>
+                        <option value="Продвинутый">Продвинутый</option>
+                    </select>
+                    <div class="error-message" id="error-hobby-level"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="hobby-since">Занимаюсь с *</label>
+                    <input type="text" id="hobby-since" placeholder="Например: 2023 года">
+                    <div class="error-message" id="error-hobby-since"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="hobby-frequency">Частота занятий *</label>
+                    <input type="text" id="hobby-frequency" placeholder="Например: 2 раза в неделю">
+                    <div class="error-message" id="error-hobby-frequency"></div>
+                </div>
+                
+                <button type="submit" class="add-button">Добавить увлечение</button>
+                <button type="button" id="reset-button" class="reset-button">Сбросить все данные</button>
+            </form>
+            
+            <h2>Мои увлечения</h2>
+            <p>Вот более детальная информация о моих интересах и хобби:</p>
+            
+            <table id="hobbies-table" class="hobbies-table">
+                <thead>
+                    <tr>
+                        <th>Увлечение</th>
+                        <th>Описание</th>
+                        <th>Уровень опыта</th>
+                        <th>Занимаюсь с</th>
+                        <th>Частота занятий</th>
+                        <th>Действия</th>
+                    </tr>
+                </thead>
+                <tbody id="hobbies-tbody">
+                </tbody>
+            </table>
+            
+            <p class="external-link">Посетите мою любимую шахматную платформу: <a href="https://chess.com" target="_blank">Chess.com</a></p>
+        </section>
+        
+        <section id="slider-section" class="section-block">
+            <h2>Мои достижения и интересы</h2>
+            
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide active">
+                        <div class="slide-content">
+                            <h3>Учеба в ОмГТУ</h3>
+                            <p>Я студент Омского государственного технического университета, специальность "Прикладная информатика". Учусь на 3 курсе.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="slide">
+                        <div class="slide-content">
+                            <h3>Любимый вид спорта</h3>
+                            <p>Регулярно посещаю тренажерный зал 3 раза в неделю. Спорт помогает сохранять энергию и концентрацию.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="slide">
+                        <div class="slide-content">
+                            <h3>Увлечение шахматами</h3>
+                            <p>Играю в шахматы с детства. Участвую в университетских турнирах и играю онлайн на платформе Chess.com.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="slide">
+                        <div class="slide-content">
+                            <h3>Программирование</h3>
+                            <p>Изучаю Python и веб-разработку. Создаю свои проекты и постоянно учусь новым технологиям в IT-сфере.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="slider-btn prev-btn">‹</button>
+                <button class="slider-btn next-btn">›</button>
+                
+                <div class="slider-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                    <span class="indicator" data-slide="3"></span>
+                </div>
+            </div>
+        </section>
+        
+        <section id="education" class="section-block">
+            <h2>Мое образование</h2>
+            <p>В настоящее время я являюсь студентом Омского государственного технического университета. Вот ключевые моменты моего образовательного пути:</p>
+            <ol>
+                <li>Окончил школу</li>
+                <li>Окончил колледж по специальности "Оператор информационных систем и ресурсов"</li>
+                <li>Поступил в ОмГТУ на специальность "Прикладная информатика"</li>
+                <li>Осваиваю современные технологии веб-разработки</li>
+            </ol>
+        </section>
+        
+        <section id="contact-info" class="section-block">
+            <h2>Контакты</h2>
+            <address>
+                <p><strong>Свяжитесь со мной:</strong></p>
+                <a href="mailto:ivanbichun@gmail.com">Email: ivanbichun@gmail.com</a><br>
+                <a href="tel:+7(923)458-81-62">Телефон: +7 (923) 458 81 62</a>
+            </address>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <p>© 2025 Бичун Иван Сергеевич. Все права защищены.</p>
+        <p>Омский государственный технический университет</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
